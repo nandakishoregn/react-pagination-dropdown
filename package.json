@@ -1,41 +1,35 @@
 {
-    "name": "@gnnrao/react-pagination-dropdown",
-    "version": "1.0.0",
-    "description": "Virtualized, searchable, paginated React dropdown for huge datasets",
-    "main": "./dist/index.js",
-    "module": "./dist/index.mjs",
-    "types": "./dist/index.d.ts",
-    "exports": {
-        ".": {
-            "types": "./dist/index.d.ts",
-            "import": "./dist/index.mjs",
-            "require": "./dist/index.js"
-        }
-    },
-    "files": [
-        "dist"
-    ],
-   "scripts": {
-  "build": "tsup src/index.ts --format cjs,esm --external react,react-dom && tsc --emitDeclarationOnly --outDir dist",
-  "prepublishOnly": "npm run build"
-}
-,
-    "peerDependencies": {
-        "react": ">=18.0.0",
-        "react-dom": ">=18.0.0"
-    },
-    "keywords": [
-        "react",
-        "dropdown",
-        "pagination",
-        "virtualized",
-        "typescript"
-    ],
-    "license": "MIT",
-    "devDependencies": {
-        "@types/react": "^19.3.3",
-        "@types/react-dom": "^19.3.0",
-        "tsup": "^9.0.0",
-        "typescript": "^5.7.0"
+  "name": "@gnnrao/react-pagination-dropdown",
+  "version": "1.0.0",
+  "description": "Virtualized, searchable, paginated React dropdown for huge datasets",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
     }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --external react,react-dom",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  },
+  "license": "MIT"
 }
