@@ -8,23 +8,37 @@ on:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
+
     steps:
+      # Step 1: Checkout repository
       - name: Checkout code
         uses: actions/checkout@v4
 
+      # Step 2: Setup Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          registry-url: 'https://npmjs.org'
+          registry-url: 'https://registry.npmjs.org/'
 
+      # Step 3: Configure npm registry
+      - name: Configure npm
+        run: |
+          npm config set registry https://registry.npmjs.org/
+          npm config get registry
+
+      # Step 4: Install dependencies
       - name: Install dependencies
-        run: npm install --legacy-peer-deps --registry=https://npmjs.org
+        run: |
+          npm install --legacy-peer-deps \
+            --registry=https://registry.npmjs.org/
 
+      # Step 5: Build package
       - name: Build package
         run: npm run build
 
+      # Step 6: Publish package
       - name: Publish to npm
-        run: npm publish --access public --registry=https://npmjs.org
+        run: npm publish --access public --registry=https://registry.npmjs.org/
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
