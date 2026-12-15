@@ -1,7 +1,25 @@
 {
   "name": "@gnnrao/react-pagination-dropdown",
   "version": "1.0.1",
-  "description": "Virtualized, searchable, paginated React dropdown for huge datasets",
+   "description": "React TypeScript searchable dropdown with server-side pagination, infinite scrolling, virtualized rendering, REST API integration, and debounced search.",
+  "keywords": [
+    "react",
+    "react-dropdown",
+    "react-pagination-dropdown",
+    "searchable-react-dropdown",
+    "infinite-scroll-dropdown",
+    "react-typescript-dropdown",
+    "virtualized-dropdown",
+    "server-side-pagination",
+    "api-dropdown",
+    "react-select-alternative",
+    "react-component",
+    "npm-package",
+    "dynamic-dropdown",
+    "dropdown for huge datasets",
+    "dataset",
+    "many records"
+  ]
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
