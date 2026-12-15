@@ -19,7 +19,15 @@
     "dropdown for huge datasets",
     "dataset",
     "many records"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nandakishoregn/react-pagination-dropdown.git"
+  },
+  "homepage": "https://github.com/nandakishoregn/react-pagination-dropdown#readme",
+  "bugs": {
+    "url": "https://github.com/nandakishoregn/react-pagination-dropdown/issues"
+  },
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
