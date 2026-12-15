@@ -1,6 +1,6 @@
 {
   "name": "@gnnrao/react-pagination-dropdown",
-  "version": "1.0.0",
+  "version": "1.0.0.1",
   "description": "Virtualized, searchable, paginated React dropdown for huge datasets",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
